@@ -1,0 +1,5 @@
+model,parameters,checkpoint_step,story_ppl,reply_ppl,chat_hits,chat_prompts,decode_tokens_per_second
+29M Base,29368832,5000,5.66,8.02,0,8,1101.0
+29M SFT,29368832,1000,6.78,5.18,1,8,1129.2
+50M Base,49625600,11750,4.65,6.43,0,8,721.1
+50M SFT,49625600,1500,5.58,4.16,1,8,716.9

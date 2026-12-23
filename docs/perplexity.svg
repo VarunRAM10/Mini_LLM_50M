@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 305" font-family="Arial, sans-serif" fill="#f1f6fc"><title>Validation perplexity by checkpoint</title><rect width="920" height="305" rx="16" fill="#111923"/>
+<text x="26" y="43" font-size="20" font-weight="bold">Checkpoint</text>
+<text x="185" y="43" font-size="20" font-weight="bold">Story perplexity</text>
+<text x="556" y="43" font-size="20" font-weight="bold">Reply perplexity</text>
+<text x="26" y="91" font-size="18">29M Base</text>
+<rect x="185" y="76" width="280" height="18" rx="4" fill="#263342"/><rect x="185" y="76" width="192.44" height="18" rx="4" fill="#76e2c5"/><text x="477" y="91" font-size="17">5.66</text>
+<rect x="556" y="76" width="280" height="18" rx="4" fill="#263342"/><rect x="556" y="76" width="272.68" height="18" rx="4" fill="#76e2c5"/><text x="848" y="91" font-size="17">8.02</text>
+<text x="26" y="140" font-size="18">29M SFT</text>
+<rect x="185" y="125" width="280" height="18" rx="4" fill="#263342"/><rect x="185" y="125" width="230.52" height="18" rx="4" fill="#76e2c5"/><text x="477" y="140" font-size="17">6.78</text>
+<rect x="556" y="125" width="280" height="18" rx="4" fill="#263342"/><rect x="556" y="125" width="176.12" height="18" rx="4" fill="#76e2c5"/><text x="848" y="140" font-size="17">5.18</text>
+<text x="26" y="189" font-size="18">50M Base</text>
+<rect x="185" y="174" width="280" height="18" rx="4" fill="#263342"/><rect x="185" y="174" width="158.10000000000002" height="18" rx="4" fill="#ffb37b"/><text x="477" y="189" font-size="17">4.65</text>
+<rect x="556" y="174" width="280" height="18" rx="4" fill="#263342"/><rect x="556" y="174" width="218.62" height="18" rx="4" fill="#ffb37b"/><text x="848" y="189" font-size="17">6.43</text>
+<text x="26" y="238" font-size="18">50M SFT</text>
+<rect x="185" y="223" width="280" height="18" rx="4" fill="#263342"/><rect x="185" y="223" width="189.72" height="18" rx="4" fill="#ffb37b"/><text x="477" y="238" font-size="17">5.58</text>
+<rect x="556" y="223" width="280" height="18" rx="4" fill="#263342"/><rect x="556" y="223" width="141.44" height="18" rx="4" fill="#ffb37b"/><text x="848" y="238" font-size="17">4.16</text>
+<text x="26" y="282" font-size="15" fill="#b2c1d6">Lower is better within each column  ·  Same validation samples across all four checkpoints</text></svg>

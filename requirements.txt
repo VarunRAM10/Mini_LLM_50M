@@ -1,0 +1,6 @@
+mlx
+datasets
+tokenizers==0.22.2
+numpy
+tqdm
+streamlit>=1.32
